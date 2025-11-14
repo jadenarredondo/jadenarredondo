@@ -1,16 +1,39 @@
-## Hi there 👋
+## Hello my name is Jaden!
 
-<!--
-**jadenarredondo/jadenarredondo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am a computer science student graduating in May 2026, and I have a passion for game development, learning, and using my creativity...
 
-Here are some ideas to get you started:
+## Skills and interests
+- Game development (Unity, C#)
+- Software engineering fundamentals (data structures, algorithms, logic circuits)
+- Project cooperation & communication
+- Problem-solving under pressure
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Selected Projects
+- [2D-game-unity-prototype](https://github.com/jadenarredondo/2D-game-unity-prototype)
+- [quickApp](https://github.com/jadenarredondo/quickApp)
+
+
+## Currently working on:
+- [Merchants-Gambit](https://github.com/ChristheSalad/Merchants-Gambit)
+- [Coffee_SeniorProj](https://github.com/D-glitch447/Coffee_SeniorProj)
+
+
+## I’m looking to collaborate on:
+- Beginner-friendly game dev projects  
+- Simple web or app projects to build experience  
+- Anything that helps me grow as a developer  
+
+## I’m looking for help with
+- Improving my code structure and best practices  
+- Expanding my knowledge in coding in general
+
+## Fun fact:
+- I love Souls games (Sekiro is my one true love)
+- I am currently on a Valorant kick
+- The best puzzle/story game I've ever played is Outer Wilds and I highly recommend it!
+
+## How to reach me:
+- Email: jadeneli52@gmail.com
+- Linkedin: [Linkedin](linkedin.com/in/jaden-arredondo-7b7a34252/)
+
+I’m always learning and looking for something new to do! Feel free to explore my repositories or contact me about opportunities.
