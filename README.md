@@ -1,6 +1,6 @@
 ## Hello my name is Jaden!
 
-I am a computer science student graduating in May 2026, and I have a passion for game development, learning, and using my creativity...
+I am a computer science student graduating in May 2026, and I have a passion for game development, learning, and creativity.
 
 ## Skills and interests
 - Game development (Unity, C#)
