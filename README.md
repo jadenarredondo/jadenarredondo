@@ -9,14 +9,15 @@ I am a computer science student graduating in May 2026, and I have a passion for
 - Problem-solving under pressure
 
 ## Selected Projects
+- [Myth-TD](https://github.com/JRB1017/Myth-TD)
+- [Merchants-Gambit](https://github.com/ChristheSalad/Merchants-Gambit)
+- [Coffee_SeniorProj](https://github.com/D-glitch447/Coffee_SeniorProj)
 - [2D-game-unity-prototype](https://github.com/jadenarredondo/2D-game-unity-prototype)
 - [quickApp](https://github.com/jadenarredondo/quickApp)
 
-
 ## Currently working on:
-- [Merchants-Gambit](https://github.com/ChristheSalad/Merchants-Gambit)
-- [Coffee_SeniorProj](https://github.com/D-glitch447/Coffee_SeniorProj)
 
+...
 
 ## I’m looking to collaborate on:
 - Beginner-friendly game dev projects  
